@@ -1,0 +1,42 @@
+# Compilados y caches
+**/bin/
+**/obj/
+**/build/
+**/.gradle/
+.idea/
+*.apk
+*.aab
+
+# Datos locales de la PC y del celular (emparejamiento, diseño, sensores)
+pairing.json
+layout*.json
+sensors.json
+skin.txt
+# El diseño de fábrica sí va al repositorio
+!Backend/src/PcMonitor.App/Predeterminado/layout.json
+Frontend/android/local.properties
+
+# Respaldos de la desinstalación de Ruflo: datos de sesión y memoria
+Historial/backup-*/
+
+# Logs y volcados de sensores de pruebas (tienen datos de la PC)
+Docs/pruebas/*.log
+Docs/pruebas/sensores-*.txt
+
+# Sistema
+Thumbs.db
+desktop.ini
+
+# Copias sueltas de los ejemplos (ya están en la carpeta sin extensión rara)
+*.bin-copia
+# Carpeta instalable que arma Backend/empaquetar.ps1
+dist/
+
+# Notas internas: quedan en la PC, no se publican
+Historial/
+Agentes/
+Docs/*
+!Docs/Modelos.md
+!Docs/Skins.md
+!Docs/Protocolo.md
+!Docs/capturas/

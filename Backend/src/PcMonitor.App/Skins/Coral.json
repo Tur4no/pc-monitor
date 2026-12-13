@@ -1,0 +1,16 @@
+{
+  "paper": "#F8F3F0",
+  "panel": "#FFFFFF",
+  "bar": "#F0E8E3",
+  "ink": "#2A1F1C",
+  "muted": "#6B5D58",
+  "line": "#E0D3CC",
+  "accent": "#C4492A",
+  "accentInk": "#FFFFFF",
+  "highlight": "#C4492A",
+  "font": "Trebuchet MS",
+  "titleFont": "Trebuchet MS",
+  "fontScale": 1,
+  "radius": 18,
+  "border": 1
+}

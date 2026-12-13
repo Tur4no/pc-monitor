@@ -1,0 +1,32 @@
+CÓMO USAR PC MONITOR
+
+Antes de empezar
+- La PC y el celular tienen que estar en la misma red, o conectados por cable USB.
+- El celular necesita Android 5.0 o superior.
+- En Ajustes, abajo a la izquierda, ves qué está instalado y qué falta. Sin PawnIO no se leen algunas temperaturas, relojes y consumos.
+
+Instalar la app en el celular (por cable)
+1. En el celular, activá las opciones de desarrollador y la depuración USB.
+2. Enchufalo a la PC y aceptá el permiso que aparece en el celular.
+3. En Conectar, tocá "Instalar APK por USB". Necesita Android Platform Tools (ADB).
+
+Conectar por Wi-Fi
+1. En Conectar, tocá "Generar código QR".
+2. En el celular, abrí PC Monitor y escaneá el QR. El código vence a los 120 segundos.
+
+Si no podés escanear el QR
+1. En la PC, tocá "Mostrar IP y código".
+2. En el celular, tocá "Ingresar el código a mano", escribí la IP y el código y tocá "Conectar".
+3. Compará los cuatro grupos de letras y números del celular con los de la PC. Tocá "Coincide" solo si son iguales.
+
+Conectar por cable
+1. Con el celular enchufado y la depuración USB activada, tocá "Conexión por USB".
+
+Armar la pantalla del celular
+- En Sensores elegís qué mostrar.
+- En Pantalla acomodás los instrumentos y lo enviás al celular.
+
+Si no conecta
+- Revisá que el celular y la PC estén en el mismo Wi-Fi, y que no sea una red de invitados.
+- Generá un código nuevo.
+- Al cerrar PC Monitor los celulares quedan desemparejados: hay que volver a conectarlos.

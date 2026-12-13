@@ -1,0 +1,16 @@
+{
+  "paper": "#0A1030",
+  "panel": "#121A45",
+  "bar": "#060A20",
+  "ink": "#E8EEFA",
+  "muted": "#93A0C4",
+  "line": "#2A3670",
+  "accent": "#6CC8F5",
+  "accentInk": "#04122A",
+  "highlight": "#6CC8F5",
+  "font": "Calibri",
+  "titleFont": "Calibri",
+  "fontScale": 1.1,
+  "radius": 10,
+  "border": 1
+}

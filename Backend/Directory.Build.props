@@ -1,0 +1,7 @@
+<Project>
+  <!-- Los compilados no guardan la carpeta de quien compila. Las pruebas sí la necesitan para encontrar sus ejemplos. -->
+  <PropertyGroup Condition="'$(MSBuildProjectName)' != 'PcMonitor.Tests'">
+    <PathMap>$(MSBuildThisFileDirectory)=/src/</PathMap>
+    <EnableSourceLink>false</EnableSourceLink>
+  </PropertyGroup>
+</Project>

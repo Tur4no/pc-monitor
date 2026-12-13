@@ -1,0 +1,22 @@
+PRIVACIDAD
+
+PC Monitor no tiene cuentas, publicidad ni estadísticas de uso, y no envía datos a internet.
+
+Qué se lee en la PC
+Los sensores del equipo: nombres de los componentes y sus valores (temperaturas, cargas, velocidades, consumo, memoria y discos), y el nombre de la PC.
+
+A dónde va
+Solo al celular que conectaste, por tu red local o por cable. La conexión va cifrada (TLS) y el celular solo acepta la PC con la que lo emparejaste. El puerto 8787 queda cerrado hasta que generás un código QR o conectás por USB.
+
+Qué se guarda en la PC
+- En la carpeta de datos (ver Ajustes): tus sensores elegidos, nombres, diseño de pantalla, imágenes, instrumentos y skin.
+- Mientras está abierto: el nombre de cada celular conectado, el nombre de su Wi-Fi y una huella de su clave. Se borra al cerrar PC Monitor.
+
+Qué hace la app del celular
+- La clave de la conexión queda solo en memoria y se pierde al cerrar la app.
+- Guarda los instrumentos personalizados que le manda la PC.
+- Pide la cámara para leer el QR.
+- Pide la ubicación solo porque Android la exige para leer el nombre del Wi-Fi, y así avisarte si cambió de red. No lee ni guarda dónde estás.
+
+Enlaces
+Los enlaces de Ajustes abren sitios de terceros en tu navegador, con sus propias condiciones.

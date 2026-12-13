@@ -1,0 +1,16 @@
+{
+  "paper": "#F6F7F8",
+  "panel": "#FFFFFF",
+  "bar": "#ECEEF0",
+  "ink": "#14171A",
+  "muted": "#5B626B",
+  "line": "#D5D9DE",
+  "accent": "#0B7D61",
+  "accentInk": "#FFFFFF",
+  "highlight": "#0B7D61",
+  "font": "Segoe UI",
+  "titleFont": "Segoe UI Semibold",
+  "fontScale": 1,
+  "radius": 8,
+  "border": 1
+}

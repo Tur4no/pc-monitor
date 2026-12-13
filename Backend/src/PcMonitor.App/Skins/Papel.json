@@ -1,0 +1,16 @@
+{
+  "paper": "#F3EFE6",
+  "panel": "#FBF9F3",
+  "bar": "#E9E3D6",
+  "ink": "#1F1B14",
+  "muted": "#6A6153",
+  "line": "#CFC6B3",
+  "accent": "#7A3B12",
+  "accentInk": "#FFF8EC",
+  "highlight": "#7A3B12",
+  "font": "Cambria",
+  "titleFont": "Georgia",
+  "fontScale": 1.05,
+  "radius": 2,
+  "border": 1
+}

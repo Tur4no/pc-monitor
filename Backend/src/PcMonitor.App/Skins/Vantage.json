@@ -1,0 +1,16 @@
+{
+  "paper": "#04090C",
+  "panel": "#121A20",
+  "bar": "#0A1116",
+  "ink": "#EBEFF2",
+  "muted": "#98A4AD",
+  "line": "#26343F",
+  "accent": "#BCF053",
+  "accentInk": "#0F1703",
+  "highlight": "#BCF053",
+  "font": "Bahnschrift",
+  "titleFont": "Bahnschrift",
+  "fontScale": 1,
+  "radius": 4,
+  "border": 1
+}

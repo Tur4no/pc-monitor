@@ -1,0 +1,311 @@
+{
+ "orientation": "portrait",
+ "cols": 10,
+ "mode": "tiles",
+ "theme": {
+  "bg": "#000000",
+  "card": "#004080",
+  "accent": "#6AB0F0",
+  "warn": "#F5B93C",
+  "text": "#EEF0F2",
+  "muted": "#A3A9B0"
+ },
+ "widgets": [
+  {
+   "type": "clock",
+   "style": "date",
+   "card": "transparent",
+   "col": 1,
+   "row": 0,
+   "w": 8,
+   "h": 3
+  },
+  {
+   "type": "ring",
+   "label": "",
+   "max": 100,
+   "color": "#6AB0F0",
+   "card": "transparent",
+   "col": 0,
+   "row": 3,
+   "w": 5,
+   "h": 5
+  },
+  {
+   "type": "bar",
+   "label": "CPU",
+   "max": 100,
+   "color": "#6AB0F0",
+   "card": "transparent",
+   "col": 5,
+   "row": 3,
+   "w": 5,
+   "h": 2
+  },
+  {
+   "type": "bar",
+   "label": "GPU",
+   "max": 100,
+   "style": "segments",
+   "color": "#80FF80",
+   "card": "transparent",
+   "col": 5,
+   "row": 9,
+   "w": 5,
+   "h": 2
+  },
+  {
+   "type": "chart",
+   "label": "",
+   "max": 3000,
+   "points": 60,
+   "style": "bars",
+   "color": "#F0905F",
+   "card": "transparent",
+   "col": 5,
+   "row": 5,
+   "w": 5,
+   "h": 3
+  },
+  {
+   "type": "chart",
+   "label": "",
+   "max": 3000,
+   "points": 60,
+   "style": "bars",
+   "color": "#80FF80",
+   "card": "transparent",
+   "col": 5,
+   "row": 11,
+   "w": 5,
+   "h": 3
+  },
+  {
+   "type": "custom",
+   "label": "",
+   "max": 100,
+   "style": "aguja",
+   "color": "#80FF80",
+   "card": "transparent",
+   "col": 0,
+   "row": 9,
+   "w": 5,
+   "h": 5
+  },
+  {
+   "type": "chart",
+   "label": "RAM",
+   "max": 100,
+   "points": 60,
+   "style": "area",
+   "color": "#F5B93C",
+   "card": "transparent",
+   "col": 0,
+   "row": 15,
+   "w": 10,
+   "h": 4
+  },
+  {
+   "type": "title",
+   "text": "--------------------------------------------",
+   "color": "#75F962",
+   "col": 1,
+   "row": 8,
+   "w": 8,
+   "h": 1
+  },
+  {
+   "type": "title",
+   "text": "----------------------------------------------",
+   "color": "#63F867",
+   "col": 1,
+   "row": 14,
+   "w": 8,
+   "h": 1
+  }
+ ],
+ "sensorThemes": {
+  "gpu": {
+   "type": "",
+   "color": "#80FF80",
+   "card": "transparent"
+  },
+  "cpu": {
+   "type": "",
+   "color": "#6AB0F0",
+   "card": "transparent"
+  },
+  "motherboard": {
+   "type": "",
+   "color": "#F0905F",
+   "card": "transparent"
+  },
+  "memory": {
+   "type": "",
+   "color": "#F5B93C",
+   "card": "transparent"
+  },
+  "storage": {
+   "type": "",
+   "color": "#B59CF0",
+   "card": "transparent"
+  }
+ },
+ "models": {
+  "aguja": {
+   "tipo": "medidor",
+   "w": 2,
+   "h": 2,
+   "shapes": [
+    {
+     "t": "circle",
+     "x": 50,
+     "y": 46,
+     "w": 0,
+     "h": 0,
+     "x2": 0,
+     "y2": 0,
+     "r": 42,
+     "r2": 0,
+     "start": 0,
+     "sweep": 0,
+     "width": 0,
+     "radius": 0,
+     "size": 0,
+     "count": 0,
+     "color": "well"
+    },
+    {
+     "t": "ticks",
+     "x": 50,
+     "y": 46,
+     "w": 0,
+     "h": 0,
+     "x2": 0,
+     "y2": 0,
+     "r": 40,
+     "r2": 35,
+     "start": 135,
+     "sweep": 270,
+     "width": 1,
+     "radius": 0,
+     "size": 0,
+     "count": 11,
+     "color": "muted"
+    },
+    {
+     "t": "arc",
+     "x": 50,
+     "y": 46,
+     "w": 0,
+     "h": 0,
+     "x2": 0,
+     "y2": 0,
+     "r": 31,
+     "r2": 0,
+     "start": 135,
+     "sweep": 270,
+     "width": 5,
+     "radius": 0,
+     "size": 0,
+     "count": 0,
+     "color": "track"
+    },
+    {
+     "t": "arc",
+     "x": 50,
+     "y": 46,
+     "w": 0,
+     "h": 0,
+     "x2": 0,
+     "y2": 0,
+     "r": 31,
+     "r2": 0,
+     "start": 135,
+     "sweep": 270,
+     "width": 5,
+     "radius": 0,
+     "size": 0,
+     "count": 0,
+     "color": "zone",
+     "bind": "value"
+    },
+    {
+     "t": "needle",
+     "x": 50,
+     "y": 46,
+     "w": 0,
+     "h": 0,
+     "x2": 0,
+     "y2": 0,
+     "r": 28,
+     "r2": 0,
+     "start": 135,
+     "sweep": 270,
+     "width": 2.5,
+     "radius": 0,
+     "size": 0,
+     "count": 0,
+     "color": "value"
+    },
+    {
+     "t": "circle",
+     "x": 50,
+     "y": 46,
+     "w": 0,
+     "h": 0,
+     "x2": 0,
+     "y2": 0,
+     "r": 4,
+     "r2": 0,
+     "start": 0,
+     "sweep": 0,
+     "width": 0,
+     "radius": 0,
+     "size": 0,
+     "count": 0,
+     "color": "text"
+    },
+    {
+     "t": "text",
+     "x": 20,
+     "y": 68,
+     "w": 60,
+     "h": 16,
+     "x2": 0,
+     "y2": 0,
+     "r": 0,
+     "r2": 0,
+     "start": 0,
+     "sweep": 0,
+     "width": 0,
+     "radius": 0,
+     "size": 12,
+     "count": 0,
+     "color": "ink",
+     "text": "{value} {unit}"
+    },
+    {
+     "t": "text",
+     "x": 5,
+     "y": 86,
+     "w": 90,
+     "h": 12,
+     "x2": 0,
+     "y2": 0,
+     "r": 0,
+     "r2": 0,
+     "start": 0,
+     "sweep": 0,
+     "width": 0,
+     "radius": 0,
+     "size": 9,
+     "count": 0,
+     "color": "muted",
+     "text": "{label}"
+    }
+   ]
+  }
+ },
+ "fine": true
+}

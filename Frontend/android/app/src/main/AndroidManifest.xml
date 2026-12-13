@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Para leer el nombre del Wi-Fi (SSID): Android exige ubicación y estado de Wi-Fi. -->
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <!-- El protocolo v1 usa un socket propio (ws:// en la red local, ver Docs\Protocolo.md); HTTP sin cifrar queda prohibido. -->
+    <application
+        android:usesCleartextTraffic="false"
+        android:allowBackup="false"
+        android:icon="@drawable/ic_launcher"
+        android:label="PC Monitor"
+        android:theme="@android:style/Theme.Material.NoActionBar">
+        <!-- La librería fuerza horizontal; el celular se usa de pie. -->
+        <activity
+            android:name="com.journeyapps.barcodescanner.CaptureActivity"
+            android:screenOrientation="fullSensor"
+            tools:replace="android:screenOrientation" />
+        <activity
+            android:name=".MainActivity"
+            android:launchMode="singleTop"
+            android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

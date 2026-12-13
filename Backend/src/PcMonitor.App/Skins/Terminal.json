@@ -1,0 +1,16 @@
+{
+  "paper": "#000000",
+  "panel": "#0A0F0A",
+  "bar": "#000000",
+  "ink": "#C8F7C5",
+  "muted": "#6FA86C",
+  "line": "#2C5A2A",
+  "accent": "#4BE04B",
+  "accentInk": "#001A00",
+  "highlight": "#4BE04B",
+  "font": "Consolas",
+  "titleFont": "Consolas",
+  "fontScale": 0.95,
+  "radius": 0,
+  "border": 1
+}

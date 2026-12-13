@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\PcMonitor.Sensors\PcMonitor.Sensors.csproj" />
+    <ProjectReference Include="..\PcMonitor.Server\PcMonitor.Server.csproj" />
+    <ProjectReference Include="..\PcMonitor.Protocol\PcMonitor.Protocol.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- La APK de entrega viaja al lado del programa para el botón "Instalar APK por USB" (compilar antes: gradle assembleRelease). -->
+    <None Include="..\..\..\Frontend\android\app\build\outputs\apk\release\app-release.apk" Link="PcMonitor.apk" CopyToOutputDirectory="PreserveNewest" />
+    <PackageReference Include="QRCoder" Version="1.9.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Textos\*.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\..\THIRD-PARTY-NOTICES.md" Link="Textos\THIRD-PARTY-NOTICES.md" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\..\LICENSE" Link="Textos\LICENSE.txt" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Instrumentos\*.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Skins\*.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="Predeterminado\*.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\..\Docs\Skins.md" Link="Skins\LEEME.md" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\..\Docs\Modelos.md" Link="Instrumentos\LEEME.md" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <!-- Carpeta instalable (empaquetar.ps1): un .exe en ExeEn que arranca el programa desde ExeEn\bin\. -->
+  <UsingTask TaskName="CreateAppHost" AssemblyFile="$(MicrosoftNETBuildTasksAssembly)" />
+  <Target Name="ExeAfuera" AfterTargets="Publish" Condition="'$(ExeEn)' != ''">
+    <CreateAppHost AppHostSourcePath="$(AppHostSourcePath)" AppHostDestinationPath="$(ExeEn)\PcMonitor.exe" AppBinaryName="bin\$(AssemblyName).dll" IntermediateAssembly="@(IntermediateAssembly->'%(FullPath)')" WindowsGraphicalUserInterface="true" />
+  </Target>
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <SatelliteResourceLanguages>es</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+</Project>
