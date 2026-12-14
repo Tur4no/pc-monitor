@@ -9,19 +9,15 @@ Mirá los sensores de tu PC (CPU, RAM, GPU, discos, placa) en un celular Android
 - La app de PC lee los sensores y sirve los datos. La pantalla del celular se diseña desde ahí.
 - La app de Android (5.0 o superior) los dibuja.
 
-## Qué necesitás
-
-- Una PC con Windows 10 u 11 de 64 bits.
-- Un celular con Android 5.0 o superior.
-- [PawnIO](https://pawnio.eu/), para leer temperaturas y ventiladores.
-- [Android Platform Tools](https://developer.android.com/tools/releases/platform-tools) (`adb`), solo si vas a conectar por cable.
-
 ## Qué hace
 
-- Muestra carga y temperatura del procesador y la placa de video, memoria, discos, ventiladores y consumo.
-- Armás la pantalla desde la PC, con relojes, barras, gráficos e instrumentos de aguja.
+<img src="Docs/capturas/hace.png" width="800" alt="Tu celular pasa a ser un tablero con los datos de la PC en vivo: procesador (carga y temperatura), placa de video (carga, temperatura y consumo), memoria ocupada, ventiladores y discos. Elegís entre relojes, barras, gráficos e instrumentos de aguja, y armás la pantalla desde la computadora.">
 
-La app de Android sola no muestra datos: necesita el programa de PC.
+## Qué necesitás
+
+<img src="Docs/capturas/necesitas.png" width="800" alt="Una PC con Windows 10 u 11 de 64 bits, un celular con Android 5.0 o superior, PawnIO para temperaturas y ventiladores, y adb solo si conectás por cable. La app del celular necesita el programa de PC.">
+
+Enlaces: [PawnIO](https://pawnio.eu/) y [Android Platform Tools](https://developer.android.com/tools/releases/platform-tools).
 
 ## Armá la pantalla desde la PC
 
