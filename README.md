@@ -2,19 +2,24 @@
 
 <p align="center"><img src="Docs/capturas/portada.png" width="100%" alt="PC Monitor: tu PC en la mano. Editor de la pantalla del celular en la PC"></p>
 
-<p align="center"><a href="../../releases"><b>Descargar para Windows</b></a></p>
+<p align="center"><a href="../../releases/latest"><b>Descargar la última versión</b></a><br>Programa para Windows y app para Android</p>
 
 Mirá los sensores de tu PC (CPU, RAM, GPU, discos, placa) en un celular Android, por tu red local o por cable USB.
 
 - La app de PC lee los sensores y sirve los datos. La pantalla del celular se diseña desde ahí.
-- La app de Android (5.0 o superior) los dibuja. No usa internet: solo se conecta a direcciones de tu red local.
-- El puerto 8787 queda cerrado hasta que generás un QR o conectás por USB.
+- La app de Android (5.0 o superior) los dibuja.
+
+## Qué necesitás
+
+- Una PC con Windows 10 u 11 de 64 bits.
+- Un celular con Android 5.0 o superior.
+- [PawnIO](https://pawnio.eu/), para leer temperaturas y ventiladores.
+- [Android Platform Tools](https://developer.android.com/tools/releases/platform-tools) (`adb`), solo si vas a conectar por cable.
 
 ## Qué hace
 
 - Muestra carga y temperatura del procesador y la placa de video, memoria, discos, ventiladores y consumo.
 - Armás la pantalla desde la PC, con relojes, barras, gráficos e instrumentos de aguja.
-- Sin cuentas: los datos no salen de tu red.
 
 La app de Android sola no muestra datos: necesita el programa de PC.
 
@@ -39,17 +44,6 @@ Cambian colores y letras de la app de PC, no lo que muestra el celular. Se elige
 
 <a href="Docs/capturas/pc-conectar.png"><img src="Docs/capturas/pc-conectar.png" width="800" alt="Pestaña Conectar de la app de PC"></a>
 
-## Se queda en tu casa
-
-<img src="Docs/capturas/casa.png" width="800" alt="Se leen los sensores y el nombre de la PC; van solo al celular que conectaste, cifrados; queda tu diseño de pantalla y la clave no se guarda; sin cuentas, publicidad ni estadísticas.">
-
-<details>
-<summary>Ajustes de la app de PC</summary>
-
-<a href="Docs/capturas/pc-ajustes.png"><img src="Docs/capturas/pc-ajustes.png" width="800" alt="Pestaña Ajustes de la app de PC"></a>
-
-</details>
-
 ## Instalar
 
 <img src="Docs/capturas/instalar.png" width="800" alt="1. Bajá el instalador o el zip portable desde Releases y abrilo en Windows 10 u 11 de 64 bits. 2. Instalá PawnIO para temperaturas y ventiladores. 3. Instalá la APK en el celular. El instalador no está firmado: Windows puede mostrar un aviso.">
@@ -61,6 +55,23 @@ Enlaces: [Releases](../../releases) y [PawnIO](https://pawnio.eu/).
 <img src="Docs/capturas/usar.png" width="800" alt="1. Abrí PC Monitor y elegí los sensores. 2. Por Wi-Fi, generá el código QR en Conectar y escanealo. 3. Por cable, activá la depuración USB y tocá Conexión por USB. 4. En Pantalla acomodá los instrumentos y enviá al celular. Si no podés escanear, usá Mostrar IP y código. Si no conecta, revisá que estén en el mismo Wi-Fi.">
 
 Por cable se necesita [Android Platform Tools](https://developer.android.com/tools/releases/platform-tools).
+
+<details>
+<summary>Ajustes de la app de PC</summary>
+
+<a href="Docs/capturas/pc-ajustes.png"><img src="Docs/capturas/pc-ajustes.png" width="800" alt="Pestaña Ajustes de la app de PC"></a>
+
+</details>
+
+## Licencia
+
+[MIT](LICENSE). Librerías de terceros en [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+## Privacidad
+
+<img src="Docs/capturas/privacidad.png" width="800" alt="PC Monitor no tiene cuentas, publicidad ni estadísticas de uso, y no envía datos a internet. Los sensores van solo al celular que conectaste, cifrados, por tu red local o por cable.">
+
+¿Preguntas? [Abrí un issue en GitHub](../../issues).
 
 ## Compilar
 
@@ -87,16 +98,6 @@ powershell -ExecutionPolicy Bypass -File Backend\empaquetar.ps1
 Esa carpeta ya trae .NET: la PC donde se copie no necesita instalarlo.
 
 Para el instalador y el zip portable (quedan en `dist\`; hace falta Inno Setup): `powershell -ExecutionPolicy Bypass -File Backend\instalador.ps1`. La versión se cambia en ese script.
-
-## Licencia
-
-[MIT](LICENSE). Librerías de terceros en [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
-
-## Privacidad
-
-<img src="Docs/capturas/privacidad.png" width="800" alt="PC Monitor no tiene cuentas, publicidad ni estadísticas de uso, y no envía datos a internet. Los sensores van solo al celular que conectaste, cifrados, por tu red local o por cable.">
-
-¿Preguntas? [Abrí un issue en GitHub](../../issues).
 
 ## Carpetas
 
