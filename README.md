@@ -119,3 +119,9 @@ Desarrollado por Tur4no con ayuda de [Claude](https://claude.com/claude-code), l
 ## Licencia
 
 [MIT](LICENSE). Librerías de terceros en [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
+
+## Privacidad
+
+<img src="Docs/capturas/privacidad.png" width="800" alt="PC Monitor no tiene cuentas, publicidad ni estadísticas de uso, y no envía datos a internet. Los sensores van solo al celular que conectaste, cifrados, por tu red local o por cable.">
+
+¿Preguntas? [Abrí un issue en GitHub](../../issues).
