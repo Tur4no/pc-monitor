@@ -21,9 +21,11 @@ Enlaces: [PawnIO](https://pawnio.eu/) y [Android Platform Tools](https://develop
 
 ## Armá la pantalla desde la PC
 
-<p align="center"><a href="Docs/capturas/celular-vertical.png"><img src="Docs/capturas/celular-vertical.png" width="280" alt="Instrumentos de CPU, GPU y RAM en el celular"></a> <a href="Docs/capturas/celular-simplificado.png"><img src="Docs/capturas/celular-simplificado.png" width="280" alt="Lista simple de sensores en el celular"></a></p>
+Algunos ejemplos de lo que se puede armar.
 
-<p align="center"><a href="Docs/capturas/pc-vista.png"><img src="Docs/capturas/pc-vista.png" width="280" alt="La misma pantalla en una ventana del escritorio"></a></p>
+<p align="center"><a href="Docs/capturas/celular-vertical.png"><img src="Docs/capturas/celular-vertical.png" width="260" alt="Instrumentos de CPU, GPU y RAM en el celular"></a> <a href="Docs/capturas/celular-medidores.png"><img src="Docs/capturas/celular-medidores.png" width="260" alt="Ejemplo con reloj de aguja, velocímetros, termómetros y barras verticales"></a> <a href="Docs/capturas/celular-simplificado.png"><img src="Docs/capturas/celular-simplificado.png" width="260" alt="Lista simple de sensores en el celular"></a></p>
+
+<p align="center"><a href="Docs/capturas/celular-horizontal.png"><img src="Docs/capturas/celular-horizontal.png" width="800" alt="Ejemplo horizontal con reloj, barras, gráficos y discos"></a></p>
 
 ## Ocho skins
 
