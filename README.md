@@ -112,6 +112,10 @@ Para el instalador y el zip portable (quedan en `dist\`; hace falta Inno Setup):
 - `Frontend/android/` app del celular (Kotlin)
 - `Docs/` cómo crear [instrumentos](Docs/Modelos.md) y [skins](Docs/Skins.md) propios, y el [protocolo](Docs/Protocolo.md)
 
+## Créditos
+
+Desarrollado por Tur4no con ayuda de [Claude](https://claude.com/claude-code), la IA de Anthropic.
+
 ## Licencia
 
 [MIT](LICENSE). Librerías de terceros en [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
