@@ -1,7 +1,7 @@
 # Arma dist\PC-Monitor-Setup-<version>.exe y dist\PC-Monitor-portable-<version>.zip. Necesita Inno Setup.
 # (Sin acentos a proposito, como empaquetar.ps1.)
 $ErrorActionPreference = 'Stop'
-$version = '0.1.0'
+$version = '0.1.1'
 $dist = Join-Path $PSScriptRoot '..\dist'
 # Carpeta limpia: la de dist\PC Monitor tiene tus datos y lo que hayas agregado, y eso no se reparte.
 $limpia = Join-Path $dist 'instalador\PC Monitor'

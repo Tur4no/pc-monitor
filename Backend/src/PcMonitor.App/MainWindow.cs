@@ -181,7 +181,7 @@ sealed class MainWindow : Form
         foot.Controls.Add(choose);
         // Del otro lado del pie: los textos que vienen con el programa.
         var licenses = new Button { Text = "Licencias y créditos", Size = new Size(200, 32), Top = 8 };
-        licenses.Click += (_, _) => Textos.Show(settings.FindForm()!, "Licencias y créditos", "LICENSE.txt", "THIRD-PARTY-NOTICES.md");
+        licenses.Click += (_, _) => Textos.Show(settings.FindForm()!, "Licencias y créditos", "LICENSE.txt", "THIRD-PARTY-NOTICES.md", "LicenciasCompletas.txt");
         var privacy = new Button { Text = "Privacidad", Size = new Size(200, 32), Top = 48 };
         privacy.Click += (_, _) => Textos.Show(settings.FindForm()!, "Privacidad", "Privacidad.txt");
         foot.Controls.AddRange([licenses, privacy]);

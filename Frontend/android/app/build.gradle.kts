@@ -14,8 +14,8 @@ android {
         // Android 5.0: celulares viejos (ver Docs\PRD.md).
         minSdk = 21
         targetSdk = targetApi
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 2
+        versionName = "0.1.1"
     }
 
     signingConfigs {

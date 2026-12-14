@@ -96,7 +96,7 @@ class MainActivity : Activity() {
         form = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
         val title = label("PC Monitor", fg, 28f).apply { typeface = Typeface.DEFAULT_BOLD; gravity = Gravity.CENTER }
         val hint = label("Mirá los datos de tu PC en este celular. Las dos deben estar en la misma red Wi-Fi, o conectadas con cable USB.", muted, 14f).apply { gravity = Gravity.CENTER; setPadding(0, dp(8), 0, dp(24)) }
-        val scan = Button(this).apply { text = "Escanear QR de la PC"; textSize = 18f; setTextColor(bg); setBackgroundColor(accent); setOnClickListener { withLocation { scanQr() } } }
+        val scan = Button(this).apply { text = "Escanear QR"; textSize = 18f; setTextColor(bg); setBackgroundColor(accent); setOnClickListener { withLocation { scanQr() } } }
         val toggle = label("Ingresar el código a mano", accent, 14f).apply { gravity = Gravity.CENTER; setPadding(0, dp(20), 0, 0); setOnClickListener { manual.visibility = if (manual.visibility == View.VISIBLE) View.GONE else View.VISIBLE; applyBars(link.fullscreen) } }
         ip = field("IP de la PC (ej. 192.168.1.5)", InputType.TYPE_CLASS_TEXT).also { it.setText(link.savedHost) }
         code = field("Código de 6 dígitos", InputType.TYPE_CLASS_NUMBER)
@@ -116,6 +116,7 @@ class MainActivity : Activity() {
         header.addView(title); header.addView(hint)
         form.addView(full); form.addView(scan); form.addView(toggle); form.addView(manual)
         form.addView(close, LinearLayout.LayoutParams(-1, -2).apply { topMargin = dp(32) })
+        form.addView(Button(this).apply { text = "Licencias y créditos"; setOnClickListener { showLicenses() } })
 
         cards = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; visibility = View.GONE }
         // Una sola columna con scroll: en horizontal o con el teclado abierto no se corta nada.
@@ -493,6 +494,19 @@ class MainActivity : Activity() {
             c.addView(row)
         }
         return LinearLayout(this).apply { setPadding(0, dp(12), 0, 0); addView(c, LinearLayout.LayoutParams(-1, -2)) }
+    }
+
+    private fun showLicenses() {
+        val dialog = android.app.Dialog(this, android.R.style.Theme_Material_NoActionBar)
+        val text = label(assets.open("licencias.txt").bufferedReader().use { it.readText() }, muted, 13f)
+        val back = Button(this).apply { this.text = "Volver"; setOnClickListener { dialog.dismiss() } }
+        dialog.setContentView(LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setBackgroundColor(bg)
+            fitsSystemWindows = true // pisa el padding propio: los márgenes van en los hijos
+            addView(label("Licencias y créditos", fg, 20f).apply { setPadding(dp(16), dp(16), dp(16), dp(8)) })
+            text.setPadding(dp(16), 0, dp(16), dp(16))
+            addView(ScrollView(this@MainActivity).apply { addView(text) }, LinearLayout.LayoutParams(-1, 0, 1f))
+            addView(back) })
+        dialog.show()
     }
 
     private fun label(t: String, color: Int, size: Float) = TextView(this).apply { this.text = t; setTextColor(color); textSize = size }
