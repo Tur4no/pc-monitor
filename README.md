@@ -1,5 +1,9 @@
 # PC Monitor
 
+<p align="center"><img src="Docs/capturas/portada.png" width="100%" alt="PC Monitor: tu PC en la mano. Editor de la pantalla del celular en la PC"></p>
+
+<p align="center"><a href="../../releases"><b>Descargar para Windows</b></a></p>
+
 Mirá los sensores de tu PC (CPU, RAM, GPU, discos, placa) en un celular Android, por tu red local o por cable USB.
 
 - La app de PC lee los sensores y sirve los datos. La pantalla del celular se diseña desde ahí.
@@ -14,17 +18,42 @@ Mirá los sensores de tu PC (CPU, RAM, GPU, discos, placa) en un celular Android
 
 La app de Android sola no muestra datos: necesita el programa de PC.
 
-## Capturas
+## Armá la pantalla desde la PC
 
-| En el celular | Vista simplificada | En la PC ("Ver en PC") |
-|---|---|---|
-| <img src="Docs/capturas/celular-vertical.png" width="260" alt="Sensores en el celular: CPU, GPU y RAM"> | <img src="Docs/capturas/celular-simplificado.png" width="260" alt="Vista simplificada: lista de sensores"> | <img src="Docs/capturas/pc-vista.png" width="260" alt="La misma pantalla en una ventana del escritorio"> |
+<p align="center"><a href="Docs/capturas/celular-vertical.png"><img src="Docs/capturas/celular-vertical.png" width="280" alt="Instrumentos de CPU, GPU y RAM en el celular"></a> <a href="Docs/capturas/celular-simplificado.png"><img src="Docs/capturas/celular-simplificado.png" width="280" alt="Lista simple de sensores en el celular"></a></p>
 
-<img src="Docs/capturas/pc-editor.png" width="800" alt="Editor de la pantalla del celular en la PC">
+<p align="center"><a href="Docs/capturas/pc-vista.png"><img src="Docs/capturas/pc-vista.png" width="280" alt="La misma pantalla en una ventana del escritorio"></a></p>
 
-<img src="Docs/capturas/pc-conectar.png" width="800" alt="Pestaña Conectar de la app de PC">
+## Ocho skins
 
-<img src="Docs/capturas/pc-ajustes.png" width="800" alt="Pestaña Ajustes de la app de PC">
+Cambian colores y letras de la app de PC, no lo que muestra el celular. Se eligen en **Ajustes > Skin de la app**.
+
+<table>
+<tr><td align="center"><a href="Docs/capturas/skin-vantage.png"><img src="Docs/capturas/skin-vantage.png" width="400" alt="PC Monitor con la skin Vantage"></a><br>Vantage</td><td align="center"><a href="Docs/capturas/skin-grafito.png"><img src="Docs/capturas/skin-grafito.png" width="400" alt="PC Monitor con la skin Grafito"></a><br>Grafito</td></tr>
+<tr><td align="center"><a href="Docs/capturas/skin-medianoche.png"><img src="Docs/capturas/skin-medianoche.png" width="400" alt="PC Monitor con la skin Medianoche"></a><br>Medianoche</td><td align="center"><a href="Docs/capturas/skin-terminal.png"><img src="Docs/capturas/skin-terminal.png" width="400" alt="PC Monitor con la skin Terminal"></a><br>Terminal</td></tr>
+<tr><td align="center"><a href="Docs/capturas/skin-claro.png"><img src="Docs/capturas/skin-claro.png" width="400" alt="PC Monitor con la skin Claro"></a><br>Claro</td><td align="center"><a href="Docs/capturas/skin-coral.png"><img src="Docs/capturas/skin-coral.png" width="400" alt="PC Monitor con la skin Coral"></a><br>Coral</td></tr>
+<tr><td align="center"><a href="Docs/capturas/skin-papel.png"><img src="Docs/capturas/skin-papel.png" width="400" alt="PC Monitor con la skin Papel"></a><br>Papel</td><td align="center"><a href="Docs/capturas/skin-bloque.png"><img src="Docs/capturas/skin-bloque.png" width="400" alt="PC Monitor con la skin Bloque"></a><br>Bloque</td></tr>
+</table>
+
+## Conectá por QR o por cable
+
+<a href="Docs/capturas/pc-conectar.png"><img src="Docs/capturas/pc-conectar.png" width="800" alt="Pestaña Conectar de la app de PC"></a>
+
+## Se queda en tu casa
+
+| | |
+|---|---|
+| Qué se lee | Sensores del equipo y el nombre de la PC |
+| A dónde va | Solo al celular que conectaste, cifrado con TLS |
+| Qué queda | Tu diseño de pantalla. La clave no se guarda |
+| Internet | Sin cuentas, publicidad ni estadísticas de uso |
+
+<details>
+<summary>Ajustes de la app de PC</summary>
+
+<a href="Docs/capturas/pc-ajustes.png"><img src="Docs/capturas/pc-ajustes.png" width="800" alt="Pestaña Ajustes de la app de PC"></a>
+
+</details>
 
 ## Instalar
 
