@@ -41,12 +41,7 @@ Cambian colores y letras de la app de PC, no lo que muestra el celular. Se elige
 
 ## Se queda en tu casa
 
-| | |
-|---|---|
-| Qué se lee | Sensores del equipo y el nombre de la PC |
-| A dónde va | Solo al celular que conectaste, cifrado con TLS |
-| Qué queda | Tu diseño de pantalla. La clave no se guarda |
-| Internet | Sin cuentas, publicidad ni estadísticas de uso |
+<img src="Docs/capturas/casa.png" width="800" alt="Se leen los sensores y el nombre de la PC; van solo al celular que conectaste, cifrados; queda tu diseño de pantalla y la clave no se guarda; sin cuentas, publicidad ni estadísticas.">
 
 <details>
 <summary>Ajustes de la app de PC</summary>
@@ -57,28 +52,15 @@ Cambian colores y letras de la app de PC, no lo que muestra el celular. Se elige
 
 ## Instalar
 
-1. Bajá de [Releases](../../releases) el instalador `PC-Monitor-Setup` (o el zip portable) y abrilo en una PC con Windows 10 u 11 de 64 bits. No hace falta instalar .NET.
-2. Para leer temperaturas y ventiladores, instalá [PawnIO](https://pawnio.eu/).
-3. En el celular (Android 5.0 o superior), instalá la APK desde Releases, o desde la PC con **Instalar APK por USB**.
+<img src="Docs/capturas/instalar.png" width="800" alt="1. Bajá el instalador o el zip portable desde Releases y abrilo en Windows 10 u 11 de 64 bits. 2. Instalá PawnIO para temperaturas y ventiladores. 3. Instalá la APK en el celular. El instalador no está firmado: Windows puede mostrar un aviso.">
 
-El instalador no está firmado: Windows puede mostrar "Windows protegió su PC".
+Enlaces: [Releases](../../releases) y [PawnIO](https://pawnio.eu/).
 
 ## Usar
 
-1. Abrí PC Monitor, aceptá el permiso de administrador y elegí los sensores.
-2. Por Wi-Fi, con la PC y el celular en la misma red: en **Conectar**, tocá **Generar código QR** y escanealo con la app del celular.
-3. Por cable: activá la depuración USB y tocá **Conexión por USB**. Necesita [Android Platform Tools](https://developer.android.com/tools/releases/platform-tools); si no encuentra `adb.exe`, se puede elegir a mano.
-4. En **Pantalla** acomodás los instrumentos y tocás **Enviar al celular**. Con **Ver en PC** queda en el escritorio.
+<img src="Docs/capturas/usar.png" width="800" alt="1. Abrí PC Monitor y elegí los sensores. 2. Por Wi-Fi, generá el código QR en Conectar y escanealo. 3. Por cable, activá la depuración USB y tocá Conexión por USB. 4. En Pantalla acomodá los instrumentos y enviá al celular. Si no podés escanear, usá Mostrar IP y código. Si no conecta, revisá que estén en el mismo Wi-Fi.">
 
-### Si no podés escanear el QR
-
-En la PC tocá **Mostrar IP y código** y en el celular **Ingresar el código a mano**. Compará los cuatro grupos de letras y números que muestran los dos antes de tocar **Coincide**.
-
-### Si no conecta
-
-Revisá que el celular y la PC estén en el mismo Wi-Fi, y que no sea una red de invitados.
-
-La conexión va cifrada (TLS): el celular solo acepta la PC que emparejaste por QR o por USB. Si escribís la IP a mano, compará el código de verificación que muestran la PC y el celular.
+Por cable se necesita [Android Platform Tools](https://developer.android.com/tools/releases/platform-tools).
 
 ## Compilar
 
@@ -106,16 +88,6 @@ Esa carpeta ya trae .NET: la PC donde se copie no necesita instalarlo.
 
 Para el instalador y el zip portable (quedan en `dist\`; hace falta Inno Setup): `powershell -ExecutionPolicy Bypass -File Backend\instalador.ps1`. La versión se cambia en ese script.
 
-## Carpetas
-
-- `Backend/` app de PC (C#)
-- `Frontend/android/` app del celular (Kotlin)
-- `Docs/` cómo crear [instrumentos](Docs/Modelos.md) y [skins](Docs/Skins.md) propios, y el [protocolo](Docs/Protocolo.md)
-
-## Créditos
-
-Desarrollado por Tur4no con ayuda de [Claude](https://claude.com/claude-code), la IA de Anthropic.
-
 ## Licencia
 
 [MIT](LICENSE). Librerías de terceros en [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
@@ -125,3 +97,13 @@ Desarrollado por Tur4no con ayuda de [Claude](https://claude.com/claude-code), l
 <img src="Docs/capturas/privacidad.png" width="800" alt="PC Monitor no tiene cuentas, publicidad ni estadísticas de uso, y no envía datos a internet. Los sensores van solo al celular que conectaste, cifrados, por tu red local o por cable.">
 
 ¿Preguntas? [Abrí un issue en GitHub](../../issues).
+
+## Carpetas
+
+- `Backend/` app de PC (C#)
+- `Frontend/android/` app del celular (Kotlin)
+- `Docs/` cómo crear [instrumentos](Docs/Modelos.md) y [skins](Docs/Skins.md) propios, y el [protocolo](Docs/Protocolo.md)
+
+## Créditos
+
+Desarrollado por Tur4no con ayuda de [Claude](https://claude.com/claude-code), la IA de Anthropic.
